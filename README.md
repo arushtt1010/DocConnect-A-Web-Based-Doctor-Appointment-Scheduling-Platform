@@ -1,4 +1,4 @@
-# MediCare – Hospital Appointment System
+# DocConnect: A Web Based Doctor Appointment Scheduling Platform
 
 A full-stack hospital appointment booking app with Node.js/Express backend and SQLite database.
 
